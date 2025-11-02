@@ -1,0 +1,32 @@
+# Signora - Essential Requirements Only
+# Install these first, then add optional packages as needed
+
+# Core ML/AI Frameworks
+torch>=2.0.0
+transformers>=4.30.0
+openai-whisper>=20230918
+sentencepiece>=0.1.99
+
+# Audio Processing (Essential)
+sounddevice>=0.4.6
+
+# Natural Language Processing
+spacy>=3.5.0
+# Run: python -m spacy download en_core_web_sm
+
+# Data Processing
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Visualization & Plotting
+matplotlib>=3.7.0
+
+# Web App Framework
+streamlit>=1.24.0
+
+# Utilities
+tqdm>=4.65.0
+
+# Audio file support
+audioread>=3.0.0
+

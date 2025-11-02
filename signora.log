@@ -1,0 +1,566 @@
+2025-11-02 11:42:18,528 - src.utils - INFO - GPU available: NVIDIA GeForce GTX 1650
+2025-11-02 11:42:18,528 - src.utils - INFO - Starting dataset preparation...
+2025-11-02 11:42:18,528 - src.utils - INFO - Generated 40 base medical phrases
+2025-11-02 11:42:18,528 - src.utils - INFO - Total phrases after augmentation: 45
+2025-11-02 11:42:18,529 - src.utils - INFO - Created aslg_gloss_dict.json with 45 entries
+2025-11-02 11:42:18,530 - src.utils - INFO - Created bsl_gloss_dict.json with 45 entries
+2025-11-02 11:42:18,530 - src.utils - INFO - Created isl_gloss_dict.json with 45 entries
+2025-11-02 11:42:18,572 - src.utils - INFO - Created medical_phrasebook.csv with 45 phrases
+2025-11-02 11:42:18,572 - src.utils - INFO - Dataset preparation complete!
+2025-11-02 11:43:44,109 - src.utils - INFO - GPU available: NVIDIA GeForce GTX 1650
+2025-11-02 11:44:04,866 - src.utils - INFO - GPU available: NVIDIA GeForce GTX 1650
+2025-11-02 11:52:55,483 - src.utils - INFO - GPU available: NVIDIA GeForce GTX 1650
+2025-11-02 11:59:28,748 - src.utils - INFO - GPU available: NVIDIA GeForce GTX 1650
+2025-11-02 11:59:46,849 - src.utils - INFO - Loading Whisper model: base
+2025-11-02 12:00:01,609 - src.utils - INFO - Whisper model loaded successfully on cuda
+2025-11-02 12:00:01,609 - src.utils - INFO - Initializing translator for ASL
+2025-11-02 12:00:01,629 - src.utils - INFO - Loaded gloss dictionary with 45 entries
+2025-11-02 12:00:01,630 - src.utils - INFO - Loading model: Helsinki-NLP/opus-mt-en-es
+2025-11-02 12:00:07,956 - huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-11-02 12:00:37,731 - src.utils - ERROR - Error loading model: Due to a serious vulnerability issue in `torch.load`, even with `weights_only=True`, we now require users to upgrade torch to at least v2.6 in order to use the function. This version restriction does not apply when loading files with safetensors.
+See the vulnerability report here https://nvd.nist.gov/vuln/detail/CVE-2025-32434
+2025-11-02 12:00:37,749 - src.utils - INFO - Initialized SignAvatarRenderer with default avatar
+2025-11-02 12:00:37,749 - src.utils - INFO - All components initialized successfully
+2025-11-02 12:00:40,246 - huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-11-02 12:11:07,771 - src.utils - INFO - Recording audio for 5.0s...
+2025-11-02 12:11:13,650 - src.utils - INFO - Recording complete
+2025-11-02 12:11:13,654 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 12:11:13,662 - src.utils - INFO - Transcribing audio file: C:\Users\Shashank\AppData\Local\Temp\tmpwx2erfal.wav
+2025-11-02 12:11:13,693 - src.utils - ERROR - Error transcribing audio: [WinError 2] The system cannot find the file specified
+2025-11-02 12:11:13,694 - src.utils - INFO - transcribe_audio_file latency: 0.032s
+2025-11-02 12:11:13,695 - src.utils - INFO - transcribe_microphone latency: 5.924s
+2025-11-02 12:11:15,366 - src.utils - INFO - Recording audio for 5.0s...
+2025-11-02 12:11:20,646 - src.utils - INFO - Recording complete
+2025-11-02 12:11:20,647 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 12:11:20,650 - src.utils - INFO - Transcribing audio file: C:\Users\Shashank\AppData\Local\Temp\tmptmcihdwu.wav
+2025-11-02 12:11:20,660 - src.utils - ERROR - Error transcribing audio: [WinError 2] The system cannot find the file specified
+2025-11-02 12:11:20,661 - src.utils - INFO - transcribe_audio_file latency: 0.010s
+2025-11-02 12:11:20,661 - src.utils - INFO - transcribe_microphone latency: 5.294s
+2025-11-02 12:11:27,405 - src.utils - INFO - Recording audio for 5.0s...
+2025-11-02 12:11:32,952 - src.utils - INFO - Recording complete
+2025-11-02 12:11:32,955 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 12:11:32,956 - src.utils - INFO - Transcribing audio file: C:\Users\Shashank\AppData\Local\Temp\tmptvlhah5h.wav
+2025-11-02 12:11:32,967 - src.utils - ERROR - Error transcribing audio: [WinError 2] The system cannot find the file specified
+2025-11-02 12:11:32,967 - src.utils - INFO - transcribe_audio_file latency: 0.011s
+2025-11-02 12:11:32,968 - src.utils - INFO - transcribe_microphone latency: 5.564s
+2025-11-02 12:11:35,783 - src.utils - INFO - Recording audio for 5.0s...
+2025-11-02 12:11:41,063 - src.utils - INFO - Recording complete
+2025-11-02 12:11:41,065 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 12:11:41,067 - src.utils - INFO - Transcribing audio file: C:\Users\Shashank\AppData\Local\Temp\tmpahhxffxt.wav
+2025-11-02 12:11:41,077 - src.utils - ERROR - Error transcribing audio: [WinError 2] The system cannot find the file specified
+2025-11-02 12:11:41,078 - src.utils - INFO - transcribe_audio_file latency: 0.011s
+2025-11-02 12:11:41,078 - src.utils - INFO - transcribe_microphone latency: 5.295s
+2025-11-02 12:11:46,459 - src.utils - INFO - Recording audio for 5.0s...
+2025-11-02 12:11:51,723 - src.utils - INFO - Recording complete
+2025-11-02 12:11:51,726 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 12:11:51,728 - src.utils - INFO - Transcribing audio file: C:\Users\Shashank\AppData\Local\Temp\tmpdgge14oa.wav
+2025-11-02 12:11:51,737 - src.utils - ERROR - Error transcribing audio: [WinError 2] The system cannot find the file specified
+2025-11-02 12:11:51,737 - src.utils - INFO - transcribe_audio_file latency: 0.009s
+2025-11-02 12:11:51,738 - src.utils - INFO - transcribe_microphone latency: 5.279s
+2025-11-02 12:12:45,162 - src.utils - INFO - Recording audio for 5.0s...
+2025-11-02 12:12:50,266 - src.utils - INFO - Recording audio for 5.0s...
+2025-11-02 12:12:50,302 - src.utils - INFO - Recording complete
+2025-11-02 12:12:50,308 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 12:12:50,313 - src.utils - INFO - Transcribing audio file: C:\Users\Shashank\AppData\Local\Temp\tmpsh5roipl.wav
+2025-11-02 12:12:50,326 - src.utils - ERROR - Error transcribing audio: [WinError 2] The system cannot find the file specified
+2025-11-02 12:12:50,326 - src.utils - INFO - transcribe_audio_file latency: 0.013s
+2025-11-02 12:12:50,327 - src.utils - INFO - transcribe_microphone latency: 5.165s
+2025-11-02 12:12:55,702 - src.utils - INFO - Recording complete
+2025-11-02 12:12:55,704 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 12:12:55,707 - src.utils - INFO - Transcribing audio file: C:\Users\Shashank\AppData\Local\Temp\tmpx5g0hl_b.wav
+2025-11-02 12:12:55,717 - src.utils - ERROR - Error transcribing audio: [WinError 2] The system cannot find the file specified
+2025-11-02 12:12:55,718 - src.utils - INFO - transcribe_audio_file latency: 0.011s
+2025-11-02 12:12:55,718 - src.utils - INFO - transcribe_microphone latency: 5.452s
+2025-11-02 12:14:42,153 - src.utils - INFO - Recording audio for 5.0s...
+2025-11-02 12:14:47,728 - src.utils - INFO - Recording complete
+2025-11-02 12:14:47,730 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 12:14:47,733 - src.utils - INFO - Transcribing audio file: C:\Users\Shashank\AppData\Local\Temp\tmpc0olkeol.wav
+2025-11-02 12:14:47,742 - src.utils - ERROR - Error transcribing audio: [WinError 2] The system cannot find the file specified
+2025-11-02 12:14:47,743 - src.utils - INFO - transcribe_audio_file latency: 0.011s
+2025-11-02 12:14:47,743 - src.utils - INFO - transcribe_microphone latency: 5.591s
+2025-11-02 12:14:51,762 - src.utils - INFO - Recording audio for 5.0s...
+2025-11-02 12:14:57,029 - src.utils - INFO - Recording complete
+2025-11-02 12:14:57,031 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 12:14:57,035 - src.utils - INFO - Transcribing audio file: C:\Users\Shashank\AppData\Local\Temp\tmp21i9oorv.wav
+2025-11-02 12:14:57,050 - src.utils - ERROR - Error transcribing audio: [WinError 2] The system cannot find the file specified
+2025-11-02 12:14:57,050 - src.utils - INFO - transcribe_audio_file latency: 0.014s
+2025-11-02 12:14:57,051 - src.utils - INFO - transcribe_microphone latency: 5.289s
+2025-11-02 12:15:58,843 - src.utils - INFO - Transcribing audio file: C:\Users\Shashank\AppData\Local\Temp\tmpm3ivaqoc.wav
+2025-11-02 12:15:58,854 - src.utils - ERROR - Error transcribing audio: [WinError 2] The system cannot find the file specified
+2025-11-02 12:15:58,855 - src.utils - INFO - transcribe_audio_file latency: 0.012s
+2025-11-02 12:16:00,643 - src.utils - INFO - Transcribing audio file: C:\Users\Shashank\AppData\Local\Temp\tmprad5caxl.wav
+2025-11-02 12:16:00,654 - src.utils - ERROR - Error transcribing audio: [WinError 2] The system cannot find the file specified
+2025-11-02 12:16:00,654 - src.utils - INFO - transcribe_audio_file latency: 0.012s
+2025-11-02 12:16:05,191 - src.utils - INFO - Transcribing audio file: C:\Users\Shashank\AppData\Local\Temp\tmpadm3vew1.wav
+2025-11-02 12:16:05,204 - src.utils - ERROR - Error transcribing audio: [WinError 2] The system cannot find the file specified
+2025-11-02 12:16:05,205 - src.utils - INFO - transcribe_audio_file latency: 0.014s
+2025-11-02 12:16:29,746 - src.utils - INFO - Transcribing audio file: C:\Users\Shashank\AppData\Local\Temp\tmpejqr6mth.wav
+2025-11-02 12:16:29,757 - src.utils - ERROR - Error transcribing audio: [WinError 2] The system cannot find the file specified
+2025-11-02 12:16:29,757 - src.utils - INFO - transcribe_audio_file latency: 0.011s
+2025-11-02 12:16:32,326 - src.utils - INFO - Transcribing audio file: C:\Users\Shashank\AppData\Local\Temp\tmpdzx8umf8.wav
+2025-11-02 12:16:32,338 - src.utils - ERROR - Error transcribing audio: [WinError 2] The system cannot find the file specified
+2025-11-02 12:16:32,338 - src.utils - INFO - transcribe_audio_file latency: 0.012s
+2025-11-02 12:16:54,386 - src.utils - INFO - Transcribing audio file: C:\Users\Shashank\AppData\Local\Temp\tmpsfdi4fwd.wav
+2025-11-02 12:16:54,397 - src.utils - ERROR - Error transcribing audio: [WinError 2] The system cannot find the file specified
+2025-11-02 12:16:54,398 - src.utils - INFO - transcribe_audio_file latency: 0.012s
+2025-11-02 12:17:25,906 - src.utils - INFO - Transcribing audio file: C:\Users\Shashank\AppData\Local\Temp\tmp8rg49fch.wav
+2025-11-02 12:17:25,918 - src.utils - ERROR - Error transcribing audio: [WinError 2] The system cannot find the file specified
+2025-11-02 12:17:25,919 - src.utils - INFO - transcribe_audio_file latency: 0.013s
+2025-11-02 12:17:27,197 - src.utils - INFO - Transcribing audio file: C:\Users\Shashank\AppData\Local\Temp\tmp2tpt5j8s.wav
+2025-11-02 12:17:27,212 - src.utils - ERROR - Error transcribing audio: [WinError 2] The system cannot find the file specified
+2025-11-02 12:17:27,213 - src.utils - INFO - transcribe_audio_file latency: 0.016s
+2025-11-02 12:17:42,282 - src.utils - INFO - Recording audio for 10.0s...
+2025-11-02 12:17:52,576 - src.utils - INFO - Recording complete
+2025-11-02 12:17:52,581 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 12:17:52,584 - src.utils - INFO - Transcribing audio file: C:\Users\Shashank\AppData\Local\Temp\tmp3cbnawkz.wav
+2025-11-02 12:17:52,594 - src.utils - ERROR - Error transcribing audio: [WinError 2] The system cannot find the file specified
+2025-11-02 12:17:52,594 - src.utils - INFO - transcribe_audio_file latency: 0.010s
+2025-11-02 12:17:52,595 - src.utils - INFO - transcribe_microphone latency: 10.314s
+2025-11-02 12:21:17,060 - src.utils - INFO - Transcribing audio file: C:\Users\Shashank\AppData\Local\Temp\tmp8d40i9on.wav
+2025-11-02 12:21:17,073 - src.utils - ERROR - Error transcribing audio: [WinError 2] The system cannot find the file specified
+2025-11-02 12:21:17,073 - src.utils - INFO - transcribe_audio_file latency: 0.013s
+2025-11-02 12:45:11,091 - src.utils - INFO - GPU available: NVIDIA GeForce GTX 1650
+2025-11-02 12:45:30,370 - src.utils - INFO - Loading Whisper model: base
+2025-11-02 12:45:31,909 - src.utils - INFO - Whisper model loaded successfully on cuda
+2025-11-02 12:45:31,909 - src.utils - INFO - Initializing translator for ASL
+2025-11-02 12:45:31,912 - src.utils - INFO - Loaded gloss dictionary with 45 entries
+2025-11-02 12:45:31,912 - src.utils - INFO - Loading model: Helsinki-NLP/opus-mt-en-es
+2025-11-02 12:45:33,819 - src.utils - ERROR - Error loading model: Due to a serious vulnerability issue in `torch.load`, even with `weights_only=True`, we now require users to upgrade torch to at least v2.6 in order to use the function. This version restriction does not apply when loading files with safetensors.
+See the vulnerability report here https://nvd.nist.gov/vuln/detail/CVE-2025-32434
+2025-11-02 12:45:33,835 - src.utils - INFO - Initialized SignAvatarRenderer with default avatar
+2025-11-02 12:45:33,836 - src.utils - INFO - All components initialized successfully
+2025-11-02 12:45:41,553 - src.utils - INFO - Recording audio for 5.5s...
+2025-11-02 12:45:47,277 - src.utils - INFO - Recording complete. Audio shape: (88000, 1), dtype: float32
+2025-11-02 12:45:47,279 - src.utils - INFO - Audio stats: min=-0.0957, max=0.0708, mean=0.0000
+2025-11-02 12:45:47,281 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 12:45:47,281 - src.utils - INFO - Transcribing from audio array...
+2025-11-02 12:45:47,281 - src.utils - INFO - Transcribing audio array: shape=(88000,), sample_rate=16000
+2025-11-02 12:45:49,513 - src.utils - INFO - Raw text result: 'Hello, this is Shashank, I have severe head pain.'
+2025-11-02 12:45:49,514 - src.utils - INFO - Number of segments: 1
+2025-11-02 12:45:49,514 - src.utils - INFO - Transcription: Hello, this is Shashank, I have severe head pain....
+2025-11-02 12:45:49,514 - src.utils - INFO - Confidence: 0.94
+2025-11-02 12:45:49,514 - src.utils - INFO - transcribe_audio_array latency: 2.233s
+2025-11-02 12:45:49,515 - src.utils - INFO - transcribe_microphone latency: 7.962s
+2025-11-02 12:45:53,893 - src.utils - WARNING - Using rule-based translation: HELLO THIS SHASHANK I SEVERE HEAD PAIN.
+2025-11-02 12:45:53,894 - src.utils - INFO - translate latency: 0.001s
+2025-11-02 12:46:28,402 - src.utils - INFO - Exporting animation to BVH: animation_1762067788.bvh
+2025-11-02 12:46:28,403 - src.utils - INFO - BVH export complete
+2025-11-02 12:47:19,186 - src.utils - WARNING - Using rule-based translation: HELLO THIS SHASHANK I SEVERE HEAD PAIN.
+2025-11-02 12:47:19,187 - src.utils - INFO - translate latency: 0.001s
+2025-11-02 12:49:05,560 - src.utils - INFO - Switching to BSL
+2025-11-02 12:49:05,564 - src.utils - INFO - Loaded gloss dictionary with 45 entries
+2025-11-02 12:49:05,564 - src.utils - INFO - Loading model: Helsinki-NLP/opus-mt-en-fi
+2025-11-02 12:49:14,571 - huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-11-02 12:49:42,226 - src.utils - ERROR - Error loading model: Due to a serious vulnerability issue in `torch.load`, even with `weights_only=True`, we now require users to upgrade torch to at least v2.6 in order to use the function. This version restriction does not apply when loading files with safetensors.
+See the vulnerability report here https://nvd.nist.gov/vuln/detail/CVE-2025-32434
+2025-11-02 12:49:42,240 - src.utils - WARNING - Using rule-based translation: HELLO THIS SHASHANK I SEVERE HEAD PAIN.
+2025-11-02 12:49:42,240 - src.utils - INFO - translate latency: 0.000s
+2025-11-02 12:49:44,487 - huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-11-02 12:49:58,487 - src.utils - WARNING - Using rule-based translation: HELLO THIS SHASHANK I SEVERE HEAD PAIN.
+2025-11-02 12:49:58,487 - src.utils - INFO - translate latency: 0.000s
+2025-11-02 12:51:16,182 - src.utils - INFO - GPU available: NVIDIA GeForce GTX 1650
+2025-11-02 12:51:16,363 - src.utils - INFO - Initialized SignAvatarRenderer with default avatar
+2025-11-02 12:53:48,734 - src.utils - INFO - GPU available: NVIDIA GeForce GTX 1650
+2025-11-02 12:53:48,892 - src.utils - INFO - Initialized SignAvatarRenderer with default avatar
+2025-11-02 12:54:01,778 - src.utils - INFO - GPU available: NVIDIA GeForce GTX 1650
+2025-11-02 12:54:02,357 - src.utils - INFO - Initialized SignAvatarRenderer with default avatar
+2025-11-02 12:57:37,883 - src.utils - INFO - GPU available: NVIDIA GeForce GTX 1650
+2025-11-02 12:57:51,884 - src.utils - INFO - Loading Whisper model: base
+2025-11-02 12:57:53,390 - src.utils - INFO - Whisper model loaded successfully on cuda
+2025-11-02 12:57:53,390 - src.utils - INFO - Initializing translator for ASL
+2025-11-02 12:57:53,391 - src.utils - INFO - Loaded gloss dictionary with 45 entries
+2025-11-02 12:57:53,391 - src.utils - INFO - Loading model: Helsinki-NLP/opus-mt-en-es
+2025-11-02 12:57:55,300 - src.utils - ERROR - Error loading model: Due to a serious vulnerability issue in `torch.load`, even with `weights_only=True`, we now require users to upgrade torch to at least v2.6 in order to use the function. This version restriction does not apply when loading files with safetensors.
+See the vulnerability report here https://nvd.nist.gov/vuln/detail/CVE-2025-32434
+2025-11-02 12:57:55,320 - src.utils - INFO - Initialized SignAvatarRenderer with default avatar
+2025-11-02 12:57:55,320 - src.utils - INFO - All components initialized successfully
+2025-11-02 12:58:03,409 - src.utils - INFO - Recording audio for 8.0s...
+2025-11-02 12:58:11,620 - src.utils - INFO - Recording complete. Audio shape: (128000, 1), dtype: float32
+2025-11-02 12:58:11,620 - src.utils - INFO - Audio stats: min=-0.4925, max=0.3534, mean=0.0000
+2025-11-02 12:58:11,622 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 12:58:11,622 - src.utils - INFO - Transcribing from audio array...
+2025-11-02 12:58:11,622 - src.utils - INFO - Transcribing audio array: shape=(128000,), sample_rate=16000
+2025-11-02 12:58:13,274 - src.utils - INFO - Raw text result: 'Take two tablets a day, one in the morning after breakfast, one in the afternoon and one during the night.'
+2025-11-02 12:58:13,274 - src.utils - INFO - Number of segments: 1
+2025-11-02 12:58:13,276 - src.utils - INFO - Transcription: Take two tablets a day, one in the morning after breakfast, one in the afternoon and one during the ...
+2025-11-02 12:58:13,276 - src.utils - INFO - Confidence: 0.77
+2025-11-02 12:58:13,276 - src.utils - INFO - transcribe_audio_array latency: 1.653s
+2025-11-02 12:58:13,276 - src.utils - INFO - transcribe_microphone latency: 9.867s
+2025-11-02 12:58:17,681 - src.utils - WARNING - Using rule-based translation: TAKE TWO TABLETS DAY ONE IN MORNING AFTER BREAKFAST ONE IN AFTERNOON AND ONE DURING NIGHT.
+2025-11-02 12:58:17,681 - src.utils - INFO - translate latency: 0.001s
+2025-11-02 12:58:17,686 - src.utils - INFO - Rendering animation preview with 6 frames
+2025-11-02 12:58:17,755 - src.utils - INFO - Preview image shape: (1000, 800, 3)
+2025-11-02 12:59:59,090 - src.utils - INFO - GPU available: NVIDIA GeForce GTX 1650
+2025-11-02 13:00:11,143 - src.utils - INFO - Loading Whisper model: base
+2025-11-02 13:00:12,384 - src.utils - INFO - Whisper model loaded successfully on cuda
+2025-11-02 13:00:12,384 - src.utils - INFO - Initializing translator for ASL
+2025-11-02 13:00:12,385 - src.utils - INFO - Loaded gloss dictionary with 45 entries
+2025-11-02 13:00:12,385 - src.utils - INFO - Loading model: Helsinki-NLP/opus-mt-en-es
+2025-11-02 13:00:14,982 - src.utils - ERROR - Error loading model: Due to a serious vulnerability issue in `torch.load`, even with `weights_only=True`, we now require users to upgrade torch to at least v2.6 in order to use the function. This version restriction does not apply when loading files with safetensors.
+See the vulnerability report here https://nvd.nist.gov/vuln/detail/CVE-2025-32434
+2025-11-02 13:00:15,001 - src.utils - INFO - Initialized SignAvatarRenderer with default avatar
+2025-11-02 13:00:15,001 - src.utils - INFO - All components initialized successfully
+2025-11-02 13:07:40,929 - src.utils - INFO - Recording audio for 5.0s...
+2025-11-02 13:07:46,164 - src.utils - INFO - Recording complete. Audio shape: (80000, 1), dtype: float32
+2025-11-02 13:07:46,165 - src.utils - INFO - Audio stats: min=-0.6945, max=0.5179, mean=0.0000
+2025-11-02 13:07:46,167 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 13:07:46,167 - src.utils - INFO - Transcribing from audio array...
+2025-11-02 13:07:46,167 - src.utils - INFO - Transcribing audio array: shape=(80000,), sample_rate=16000
+2025-11-02 13:07:48,004 - src.utils - INFO - Raw text result: 'Take 2 tablets a day, 1 in the morning, 1 in the afternoon, 1 in the night.'
+2025-11-02 13:07:48,004 - src.utils - INFO - Number of segments: 1
+2025-11-02 13:07:48,005 - src.utils - INFO - Transcription: Take 2 tablets a day, 1 in the morning, 1 in the afternoon, 1 in the night....
+2025-11-02 13:07:48,005 - src.utils - INFO - Confidence: 0.59
+2025-11-02 13:07:48,005 - src.utils - INFO - transcribe_audio_array latency: 1.838s
+2025-11-02 13:07:48,005 - src.utils - INFO - transcribe_microphone latency: 7.076s
+2025-11-02 13:07:52,087 - src.utils - INFO - Switching to ISL
+2025-11-02 13:07:52,091 - src.utils - INFO - Loaded gloss dictionary with 45 entries
+2025-11-02 13:07:52,092 - src.utils - INFO - Loading model: Helsinki-NLP/opus-mt-en-cs
+2025-11-02 13:07:59,357 - huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-11-02 13:08:27,058 - src.utils - ERROR - Error loading model: Due to a serious vulnerability issue in `torch.load`, even with `weights_only=True`, we now require users to upgrade torch to at least v2.6 in order to use the function. This version restriction does not apply when loading files with safetensors.
+See the vulnerability report here https://nvd.nist.gov/vuln/detail/CVE-2025-32434
+2025-11-02 13:08:27,071 - src.utils - WARNING - Using rule-based translation: TAKE TWO TABLETS DAY ONE IN MORNING ONE IN AFTERNOON ONE IN NIGHT.
+2025-11-02 13:08:27,071 - src.utils - INFO - translate latency: 0.000s
+2025-11-02 13:08:27,077 - src.utils - INFO - Rendering animation preview with 6 frames
+2025-11-02 13:08:27,195 - src.utils - INFO - Preview image shape: (1000, 800, 3)
+2025-11-02 13:08:29,286 - huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-11-02 13:45:53,264 - src.utils - INFO - Loading Whisper model: base
+2025-11-02 13:45:54,889 - src.utils - INFO - Whisper model loaded successfully on cuda
+2025-11-02 13:45:54,892 - src.utils - INFO - Initializing translator for ASL
+2025-11-02 13:45:54,901 - src.utils - INFO - Loaded gloss dictionary with 45 entries
+2025-11-02 13:45:54,903 - src.utils - INFO - Loading model: Helsinki-NLP/opus-mt-en-es
+2025-11-02 13:45:57,273 - src.utils - ERROR - Error loading model: Due to a serious vulnerability issue in `torch.load`, even with `weights_only=True`, we now require users to upgrade torch to at least v2.6 in order to use the function. This version restriction does not apply when loading files with safetensors.
+See the vulnerability report here https://nvd.nist.gov/vuln/detail/CVE-2025-32434
+2025-11-02 13:45:57,286 - src.utils - INFO - Initialized SignAvatarRenderer with default avatar
+2025-11-02 13:45:57,287 - src.utils - INFO - All components initialized successfully
+2025-11-02 13:46:11,492 - src.utils - INFO - Recording audio for 3.0s...
+2025-11-02 13:46:14,728 - src.utils - INFO - Recording complete. Audio shape: (48000, 1), dtype: float32
+2025-11-02 13:46:14,732 - src.utils - INFO - Audio stats: min=-0.0197, max=0.0264, mean=-0.0000
+2025-11-02 13:46:14,734 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 13:46:14,734 - src.utils - INFO - Transcribing from audio array...
+2025-11-02 13:46:14,734 - src.utils - INFO - Transcribing audio array: shape=(48000,), sample_rate=16000
+2025-11-02 13:46:17,796 - src.utils - INFO - Raw text result: 'I'm going to get you a little bit more. I'm going to get you a little bit more. I'm going to get you a little bit more. I'm going to get you a little bit more. I'm going to get you a little bit more. I'm going to get you a little bit more. I'm going to get you a little bit more. I'm going to get you a little bit more. I'm going to get you a little bit more. I'm going to get you a little bit more. I'm going to get you a little bit more. I'm going to get you a little bit more. I'm going to get you a little bit more. I'm going to get you a little bit more.'
+2025-11-02 13:46:17,797 - src.utils - INFO - Number of segments: 14
+2025-11-02 13:46:17,797 - src.utils - INFO - Transcription: I'm going to get you a little bit more. I'm going to get you a little bit more. I'm going to get you...
+2025-11-02 13:46:17,797 - src.utils - INFO - Confidence: 0.20
+2025-11-02 13:46:17,797 - src.utils - INFO - transcribe_audio_array latency: 3.064s
+2025-11-02 13:46:17,797 - src.utils - INFO - transcribe_microphone latency: 6.305s
+2025-11-02 13:47:03,725 - src.utils - INFO - GPU available: NVIDIA GeForce GTX 1650
+2025-11-02 13:47:16,243 - src.utils - INFO - Loading Whisper model: base
+2025-11-02 13:47:17,797 - src.utils - INFO - Whisper model loaded successfully on cuda
+2025-11-02 13:47:17,798 - src.utils - INFO - Initializing translator for ASL
+2025-11-02 13:47:17,800 - src.utils - INFO - Loaded gloss dictionary with 45 entries
+2025-11-02 13:47:17,800 - src.utils - INFO - Loading model: Helsinki-NLP/opus-mt-en-es
+2025-11-02 13:47:19,720 - src.utils - ERROR - Error loading model: Due to a serious vulnerability issue in `torch.load`, even with `weights_only=True`, we now require users to upgrade torch to at least v2.6 in order to use the function. This version restriction does not apply when loading files with safetensors.
+See the vulnerability report here https://nvd.nist.gov/vuln/detail/CVE-2025-32434
+2025-11-02 13:47:19,736 - src.utils - INFO - Initialized SignAvatarRenderer with default avatar
+2025-11-02 13:47:19,737 - src.utils - INFO - All components initialized successfully
+2025-11-02 13:47:46,149 - src.utils - INFO - Recording audio for 3.0s...
+2025-11-02 13:47:49,361 - src.utils - INFO - Recording complete. Audio shape: (48000, 1), dtype: float32
+2025-11-02 13:47:49,363 - src.utils - INFO - Audio stats: min=-0.0001, max=0.0001, mean=0.0000
+2025-11-02 13:47:49,364 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 13:47:49,364 - src.utils - INFO - Transcribing from audio array...
+2025-11-02 13:47:49,364 - src.utils - INFO - Transcribing audio array: shape=(48000,), sample_rate=16000
+2025-11-02 13:47:50,746 - src.utils - INFO - Raw text result: ''
+2025-11-02 13:47:50,746 - src.utils - INFO - Number of segments: 0
+2025-11-02 13:47:50,747 - src.utils - INFO - Transcription: ...
+2025-11-02 13:47:50,747 - src.utils - INFO - Confidence: 0.50
+2025-11-02 13:47:50,747 - src.utils - INFO - transcribe_audio_array latency: 1.383s
+2025-11-02 13:47:50,747 - src.utils - INFO - transcribe_microphone latency: 4.598s
+2025-11-02 13:47:52,451 - src.utils - INFO - Recording audio for 3.0s...
+2025-11-02 13:47:55,642 - src.utils - INFO - Recording complete. Audio shape: (48000, 1), dtype: float32
+2025-11-02 13:47:55,643 - src.utils - INFO - Audio stats: min=-0.3380, max=0.2193, mean=-0.0000
+2025-11-02 13:47:55,643 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 13:47:55,644 - src.utils - INFO - Transcribing from audio array...
+2025-11-02 13:47:55,644 - src.utils - INFO - Transcribing audio array: shape=(48000,), sample_rate=16000
+2025-11-02 13:47:56,264 - src.utils - INFO - Raw text result: 'Hello, I'm Shashankam facing CV.'
+2025-11-02 13:47:56,264 - src.utils - INFO - Number of segments: 1
+2025-11-02 13:47:56,265 - src.utils - INFO - Transcription: Hello, I'm Shashankam facing CV....
+2025-11-02 13:47:56,265 - src.utils - INFO - Confidence: 0.64
+2025-11-02 13:47:56,265 - src.utils - INFO - transcribe_audio_array latency: 0.621s
+2025-11-02 13:47:56,265 - src.utils - INFO - transcribe_microphone latency: 3.814s
+2025-11-02 13:47:59,425 - src.utils - INFO - Recording audio for 3.0s...
+2025-11-02 13:48:02,609 - src.utils - INFO - Recording complete. Audio shape: (48000, 1), dtype: float32
+2025-11-02 13:48:02,609 - src.utils - INFO - Audio stats: min=-0.3506, max=0.1993, mean=-0.0000
+2025-11-02 13:48:02,610 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 13:48:02,610 - src.utils - INFO - Transcribing from audio array...
+2025-11-02 13:48:02,610 - src.utils - INFO - Transcribing audio array: shape=(48000,), sample_rate=16000
+2025-11-02 13:48:03,162 - src.utils - INFO - Raw text result: 'I am facing severe head...'
+2025-11-02 13:48:03,162 - src.utils - INFO - Number of segments: 1
+2025-11-02 13:48:03,162 - src.utils - INFO - Transcription: I am facing severe head......
+2025-11-02 13:48:03,162 - src.utils - INFO - Confidence: 0.72
+2025-11-02 13:48:03,162 - src.utils - INFO - transcribe_audio_array latency: 0.552s
+2025-11-02 13:48:03,162 - src.utils - INFO - transcribe_microphone latency: 3.737s
+2025-11-02 13:48:07,919 - src.utils - INFO - Recording audio for 3.0s...
+2025-11-02 13:48:11,110 - src.utils - INFO - Recording complete. Audio shape: (48000, 1), dtype: float32
+2025-11-02 13:48:11,111 - src.utils - INFO - Audio stats: min=-0.3415, max=0.1851, mean=0.0000
+2025-11-02 13:48:11,112 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 13:48:11,112 - src.utils - INFO - Transcribing from audio array...
+2025-11-02 13:48:11,112 - src.utils - INFO - Transcribing audio array: shape=(48000,), sample_rate=16000
+2025-11-02 13:48:11,660 - src.utils - INFO - Raw text result: 'I am facing severe head.'
+2025-11-02 13:48:11,660 - src.utils - INFO - Number of segments: 1
+2025-11-02 13:48:11,660 - src.utils - INFO - Transcription: I am facing severe head....
+2025-11-02 13:48:11,660 - src.utils - INFO - Confidence: 0.82
+2025-11-02 13:48:11,660 - src.utils - INFO - transcribe_audio_array latency: 0.549s
+2025-11-02 13:48:11,660 - src.utils - INFO - transcribe_microphone latency: 3.741s
+2025-11-02 13:48:15,894 - src.utils - INFO - Recording audio for 5.5s...
+2025-11-02 13:48:21,598 - src.utils - INFO - Recording complete. Audio shape: (88000, 1), dtype: float32
+2025-11-02 13:48:21,598 - src.utils - INFO - Audio stats: min=-0.3547, max=0.3275, mean=-0.0000
+2025-11-02 13:48:21,600 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 13:48:21,601 - src.utils - INFO - Transcribing from audio array...
+2025-11-02 13:48:21,601 - src.utils - INFO - Transcribing audio array: shape=(88000,), sample_rate=16000
+2025-11-02 13:48:22,203 - src.utils - INFO - Raw text result: 'I am facing severe head pain.'
+2025-11-02 13:48:22,203 - src.utils - INFO - Number of segments: 1
+2025-11-02 13:48:22,203 - src.utils - INFO - Transcription: I am facing severe head pain....
+2025-11-02 13:48:22,203 - src.utils - INFO - Confidence: 0.94
+2025-11-02 13:48:22,203 - src.utils - INFO - transcribe_audio_array latency: 0.602s
+2025-11-02 13:48:22,203 - src.utils - INFO - transcribe_microphone latency: 6.309s
+2025-11-02 13:48:24,527 - src.utils - WARNING - Using rule-based translation: I AM FACING SEVERE HEAD PAIN.
+2025-11-02 13:48:24,528 - src.utils - INFO - translate latency: 0.001s
+2025-11-02 13:48:24,532 - src.utils - INFO - Rendering animation preview with 0 frames
+2025-11-02 13:48:24,599 - src.utils - INFO - Preview image shape: (1000, 800, 3)
+2025-11-02 15:44:20,053 - src.utils - INFO - GPU available: NVIDIA GeForce GTX 1650
+2025-11-02 15:44:45,289 - src.utils - INFO - Loading Whisper model: base
+2025-11-02 15:44:47,011 - src.utils - INFO - Whisper model loaded successfully on cuda
+2025-11-02 15:44:47,012 - src.utils - INFO - Initializing translator for ASL
+2025-11-02 15:44:47,033 - src.utils - INFO - Loaded gloss dictionary with 45 entries
+2025-11-02 15:44:47,034 - src.utils - INFO - Loading model: Helsinki-NLP/opus-mt-en-es
+2025-11-02 15:44:55,246 - src.utils - ERROR - Error loading model: Due to a serious vulnerability issue in `torch.load`, even with `weights_only=True`, we now require users to upgrade torch to at least v2.6 in order to use the function. This version restriction does not apply when loading files with safetensors.
+See the vulnerability report here https://nvd.nist.gov/vuln/detail/CVE-2025-32434
+2025-11-02 15:44:55,265 - src.utils - INFO - Initialized SignAvatarRenderer with default avatar
+2025-11-02 15:44:55,266 - src.utils - INFO - Loaded 42 gestures
+2025-11-02 15:44:55,266 - src.utils - INFO - All components initialized successfully
+2025-11-02 15:52:29,065 - src.utils - INFO - Recording audio for 5.5s...
+2025-11-02 15:52:35,320 - src.utils - INFO - Recording complete. Audio shape: (88000, 1), dtype: float32
+2025-11-02 15:52:35,328 - src.utils - INFO - Audio stats: min=-0.2752, max=0.1656, mean=0.0000
+2025-11-02 15:52:35,332 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 15:52:35,332 - src.utils - INFO - Transcribing from audio array...
+2025-11-02 15:52:35,333 - src.utils - INFO - Transcribing audio array: shape=(88000,), sample_rate=16000
+2025-11-02 15:52:37,311 - src.utils - INFO - Raw text result: 'Take 2 tablets in the morning, 2 tablets in the afternoon and 1 in the night.'
+2025-11-02 15:52:37,312 - src.utils - INFO - Number of segments: 1
+2025-11-02 15:52:37,312 - src.utils - INFO - Transcription: Take 2 tablets in the morning, 2 tablets in the afternoon and 1 in the night....
+2025-11-02 15:52:37,312 - src.utils - INFO - Confidence: 0.73
+2025-11-02 15:52:37,312 - src.utils - INFO - transcribe_audio_array latency: 1.978s
+2025-11-02 15:52:37,312 - src.utils - INFO - transcribe_microphone latency: 8.247s
+2025-11-02 15:52:41,424 - src.utils - WARNING - Using rule-based translation: TAKE TWO TABLETS IN MORNING TWO TABLETS IN AFTERNOON AND ONE IN NIGHT.
+2025-11-02 15:52:41,424 - src.utils - INFO - translate latency: 0.000s
+2025-11-02 15:52:41,425 - src.utils - WARNING - Unknown sign: TABLETS, using fallback
+2025-11-02 15:52:41,425 - src.utils - WARNING - Unknown sign: IN, using fallback
+2025-11-02 15:52:41,425 - src.utils - WARNING - Unknown sign: TABLETS, using fallback
+2025-11-02 15:52:41,425 - src.utils - WARNING - Unknown sign: IN, using fallback
+2025-11-02 15:52:41,425 - src.utils - WARNING - Unknown sign: AFTERNOON, using fallback
+2025-11-02 15:52:41,425 - src.utils - WARNING - Unknown sign: AND, using fallback
+2025-11-02 15:52:41,425 - src.utils - WARNING - Unknown sign: ONE, using fallback
+2025-11-02 15:52:41,426 - src.utils - WARNING - Unknown sign: IN, using fallback
+2025-11-02 15:52:41,426 - src.utils - WARNING - Unknown sign: NIGHT., using fallback
+2025-11-02 15:52:41,431 - src.utils - INFO - Rendering animation preview with 17 frames
+2025-11-02 15:52:41,431 - src.utils - INFO - Rendering HTML animation with 17 frames
+2025-11-02 15:53:05,043 - src.utils - INFO - Rendering animation preview with 17 frames
+2025-11-02 15:53:05,044 - src.utils - INFO - Rendering HTML animation with 17 frames
+2025-11-02 15:53:05,045 - src.utils - INFO - Exporting animation to BVH: animation_1762078985.bvh
+2025-11-02 15:53:05,046 - src.utils - INFO - BVH export complete
+2025-11-02 15:53:16,781 - src.utils - INFO - Rendering animation preview with 17 frames
+2025-11-02 15:53:16,783 - src.utils - INFO - Rendering HTML animation with 17 frames
+2025-11-02 15:54:31,376 - src.utils - INFO - Recording audio for 5.5s...
+2025-11-02 15:54:37,409 - src.utils - INFO - Recording complete. Audio shape: (88000, 1), dtype: float32
+2025-11-02 15:54:37,409 - src.utils - INFO - Audio stats: min=-0.1269, max=0.0899, mean=0.0000
+2025-11-02 15:54:37,411 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 15:54:37,411 - src.utils - INFO - Transcribing from audio array...
+2025-11-02 15:54:37,411 - src.utils - INFO - Transcribing audio array: shape=(88000,), sample_rate=16000
+2025-11-02 15:54:38,037 - src.utils - INFO - Raw text result: 'The not eat food in the morning only takes'
+2025-11-02 15:54:38,037 - src.utils - INFO - Number of segments: 1
+2025-11-02 15:54:38,038 - src.utils - INFO - Transcription: The not eat food in the morning only takes...
+2025-11-02 15:54:38,038 - src.utils - INFO - Confidence: 0.49
+2025-11-02 15:54:38,038 - src.utils - INFO - transcribe_audio_array latency: 0.627s
+2025-11-02 15:54:38,038 - src.utils - INFO - transcribe_microphone latency: 6.662s
+2025-11-02 15:54:38,042 - src.utils - INFO - Rendering animation preview with 17 frames
+2025-11-02 15:54:38,042 - src.utils - INFO - Rendering HTML animation with 17 frames
+2025-11-02 15:54:40,451 - src.utils - INFO - Recording audio for 5.5s...
+2025-11-02 15:54:46,168 - src.utils - INFO - Recording complete. Audio shape: (88000, 1), dtype: float32
+2025-11-02 15:54:46,168 - src.utils - INFO - Audio stats: min=-0.1591, max=0.1044, mean=-0.0000
+2025-11-02 15:54:46,171 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 15:54:46,171 - src.utils - INFO - Transcribing from audio array...
+2025-11-02 15:54:46,171 - src.utils - INFO - Transcribing audio array: shape=(88000,), sample_rate=16000
+2025-11-02 15:54:46,817 - src.utils - INFO - Raw text result: 'Do not have breakfast, only have lunch and dinner.'
+2025-11-02 15:54:46,818 - src.utils - INFO - Number of segments: 1
+2025-11-02 15:54:46,818 - src.utils - INFO - Transcription: Do not have breakfast, only have lunch and dinner....
+2025-11-02 15:54:46,818 - src.utils - INFO - Confidence: 0.94
+2025-11-02 15:54:46,818 - src.utils - INFO - transcribe_audio_array latency: 0.648s
+2025-11-02 15:54:46,818 - src.utils - INFO - transcribe_microphone latency: 6.367s
+2025-11-02 15:54:46,822 - src.utils - INFO - Rendering animation preview with 17 frames
+2025-11-02 15:54:46,822 - src.utils - INFO - Rendering HTML animation with 17 frames
+2025-11-02 15:54:49,781 - src.utils - WARNING - Using rule-based translation: NOT BREAKFAST ONLY LUNCH AND DINNER.
+2025-11-02 15:54:49,781 - src.utils - INFO - translate latency: 0.000s
+2025-11-02 15:54:49,782 - src.utils - WARNING - Unknown sign: NOT, using fallback
+2025-11-02 15:54:49,782 - src.utils - WARNING - Unknown sign: BREAKFAST, using fallback
+2025-11-02 15:54:49,782 - src.utils - WARNING - Unknown sign: ONLY, using fallback
+2025-11-02 15:54:49,782 - src.utils - WARNING - Unknown sign: LUNCH, using fallback
+2025-11-02 15:54:49,782 - src.utils - WARNING - Unknown sign: AND, using fallback
+2025-11-02 15:54:49,782 - src.utils - WARNING - Unknown sign: DINNER., using fallback
+2025-11-02 15:54:49,787 - src.utils - INFO - Rendering animation preview with 6 frames
+2025-11-02 15:54:49,787 - src.utils - INFO - Rendering HTML animation with 6 frames
+2025-11-02 16:13:29,151 - src.utils - INFO - GPU available: NVIDIA GeForce GTX 1650
+2025-11-02 16:13:43,725 - src.utils - INFO - Loading Whisper model: base
+2025-11-02 16:13:44,998 - src.utils - INFO - Whisper model loaded successfully on cuda
+2025-11-02 16:13:44,998 - src.utils - INFO - Initializing translator for ASL
+2025-11-02 16:13:45,000 - src.utils - INFO - Loaded gloss dictionary with 45 entries
+2025-11-02 16:13:45,000 - src.utils - INFO - Loading model: Helsinki-NLP/opus-mt-en-es
+2025-11-02 16:13:46,947 - src.utils - ERROR - Error loading model: Due to a serious vulnerability issue in `torch.load`, even with `weights_only=True`, we now require users to upgrade torch to at least v2.6 in order to use the function. This version restriction does not apply when loading files with safetensors.
+See the vulnerability report here https://nvd.nist.gov/vuln/detail/CVE-2025-32434
+2025-11-02 16:13:46,964 - src.utils - INFO - Initialized SignAvatarRenderer with default avatar
+2025-11-02 16:13:46,964 - src.utils - INFO - Loaded 49 gestures
+2025-11-02 16:13:46,964 - src.utils - INFO - All components initialized successfully
+2025-11-02 16:15:24,218 - src.utils - INFO - Recording audio for 3.0s...
+2025-11-02 16:15:27,480 - src.utils - INFO - Recording complete. Audio shape: (48000, 1), dtype: float32
+2025-11-02 16:15:27,482 - src.utils - INFO - Audio stats: min=-0.4135, max=0.2146, mean=0.0000
+2025-11-02 16:15:27,482 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 16:15:27,484 - src.utils - INFO - Transcribing from audio array...
+2025-11-02 16:15:27,484 - src.utils - INFO - Transcribing audio array: shape=(48000,), sample_rate=16000
+2025-11-02 16:15:28,946 - src.utils - INFO - Raw text result: 'Hey, I'm Shishan.'
+2025-11-02 16:15:28,946 - src.utils - INFO - Number of segments: 1
+2025-11-02 16:15:28,946 - src.utils - INFO - Transcription: Hey, I'm Shishan....
+2025-11-02 16:15:28,946 - src.utils - INFO - Confidence: 0.64
+2025-11-02 16:15:28,946 - src.utils - INFO - transcribe_audio_array latency: 1.462s
+2025-11-02 16:15:28,946 - src.utils - INFO - transcribe_microphone latency: 4.727s
+2025-11-02 16:15:31,369 - src.utils - INFO - Recording audio for 3.0s...
+2025-11-02 16:15:34,645 - src.utils - INFO - Recording complete. Audio shape: (48000, 1), dtype: float32
+2025-11-02 16:15:34,645 - src.utils - INFO - Audio stats: min=-0.4269, max=0.2872, mean=-0.0000
+2025-11-02 16:15:34,646 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 16:15:34,646 - src.utils - INFO - Transcribing from audio array...
+2025-11-02 16:15:34,646 - src.utils - INFO - Transcribing audio array: shape=(48000,), sample_rate=16000
+2025-11-02 16:15:35,182 - src.utils - INFO - Raw text result: 'Have medicines after breakfast.'
+2025-11-02 16:15:35,182 - src.utils - INFO - Number of segments: 1
+2025-11-02 16:15:35,182 - src.utils - INFO - Transcription: Have medicines after breakfast....
+2025-11-02 16:15:35,182 - src.utils - INFO - Confidence: 0.81
+2025-11-02 16:15:35,182 - src.utils - INFO - transcribe_audio_array latency: 0.536s
+2025-11-02 16:15:35,182 - src.utils - INFO - transcribe_microphone latency: 3.813s
+2025-11-02 16:15:38,019 - src.utils - WARNING - Using rule-based translation: MEDICINES AFTER BREAKFAST.
+2025-11-02 16:15:38,019 - src.utils - INFO - translate latency: 0.001s
+2025-11-02 16:15:38,019 - src.utils - WARNING - Unknown sign: MEDICINES, using fallback
+2025-11-02 16:15:38,019 - src.utils - WARNING - Unknown sign: AFTER, using fallback
+2025-11-02 16:15:38,019 - src.utils - WARNING - Unknown sign: BREAKFAST., using fallback
+2025-11-02 16:15:38,024 - src.utils - INFO - Rendering animation preview with 3 frames
+2025-11-02 16:15:38,024 - src.utils - INFO - Rendering HTML animation with 3 frames
+2025-11-02 16:15:58,384 - src.utils - INFO - Recording audio for 3.0s...
+2025-11-02 16:16:01,903 - src.utils - INFO - Recording complete. Audio shape: (48000, 1), dtype: float32
+2025-11-02 16:16:01,904 - src.utils - INFO - Audio stats: min=-0.3458, max=0.2801, mean=0.0000
+2025-11-02 16:16:01,905 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 16:16:01,905 - src.utils - INFO - Transcribing from audio array...
+2025-11-02 16:16:01,905 - src.utils - INFO - Transcribing audio array: shape=(48000,), sample_rate=16000
+2025-11-02 16:16:02,440 - src.utils - INFO - Raw text result: 'Tablets after breakfast.'
+2025-11-02 16:16:02,440 - src.utils - INFO - Number of segments: 1
+2025-11-02 16:16:02,440 - src.utils - INFO - Transcription: Tablets after breakfast....
+2025-11-02 16:16:02,440 - src.utils - INFO - Confidence: 0.85
+2025-11-02 16:16:02,441 - src.utils - INFO - transcribe_audio_array latency: 0.536s
+2025-11-02 16:16:02,441 - src.utils - INFO - transcribe_microphone latency: 4.057s
+2025-11-02 16:16:02,444 - src.utils - INFO - Rendering animation preview with 3 frames
+2025-11-02 16:16:02,444 - src.utils - INFO - Rendering HTML animation with 3 frames
+2025-11-02 16:16:06,345 - src.utils - WARNING - Using rule-based translation: TABLETS AFTER BREAKFAST.
+2025-11-02 16:16:06,345 - src.utils - INFO - translate latency: 0.000s
+2025-11-02 16:16:06,346 - src.utils - WARNING - Unknown sign: TABLETS, using fallback
+2025-11-02 16:16:06,346 - src.utils - WARNING - Unknown sign: AFTER, using fallback
+2025-11-02 16:16:06,346 - src.utils - WARNING - Unknown sign: BREAKFAST., using fallback
+2025-11-02 16:16:06,351 - src.utils - INFO - Rendering animation preview with 3 frames
+2025-11-02 16:16:06,352 - src.utils - INFO - Rendering HTML animation with 3 frames
+2025-11-02 16:16:44,383 - src.utils - INFO - Rendering animation preview with 3 frames
+2025-11-02 16:16:44,383 - src.utils - INFO - Rendering HTML animation with 3 frames
+2025-11-02 16:16:44,384 - src.utils - INFO - Exporting animation to BVH: animation_1762080404.bvh
+2025-11-02 16:16:44,386 - src.utils - INFO - BVH export complete
+2025-11-02 16:17:15,263 - src.utils - INFO - Rendering animation preview with 3 frames
+2025-11-02 16:17:15,263 - src.utils - INFO - Rendering HTML animation with 3 frames
+2025-11-02 16:17:15,847 - src.utils - INFO - Rendering animation preview with 3 frames
+2025-11-02 16:17:15,848 - src.utils - INFO - Rendering HTML animation with 3 frames
+2025-11-02 16:17:16,654 - src.utils - INFO - Recording audio for 5.0s...
+2025-11-02 16:17:22,173 - src.utils - INFO - Recording complete. Audio shape: (80000, 1), dtype: float32
+2025-11-02 16:17:22,173 - src.utils - INFO - Audio stats: min=-0.3895, max=0.2655, mean=0.0000
+2025-11-02 16:17:22,174 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 16:17:22,175 - src.utils - INFO - Transcribing from audio array...
+2025-11-02 16:17:22,175 - src.utils - INFO - Transcribing audio array: shape=(80000,), sample_rate=16000
+2025-11-02 16:17:22,793 - src.utils - INFO - Raw text result: 'How are you feeling today? Have lots of water.'
+2025-11-02 16:17:22,794 - src.utils - INFO - Number of segments: 1
+2025-11-02 16:17:22,794 - src.utils - INFO - Transcription: How are you feeling today? Have lots of water....
+2025-11-02 16:17:22,794 - src.utils - INFO - Confidence: 0.94
+2025-11-02 16:17:22,794 - src.utils - INFO - transcribe_audio_array latency: 0.619s
+2025-11-02 16:17:22,794 - src.utils - INFO - transcribe_microphone latency: 6.140s
+2025-11-02 16:17:22,798 - src.utils - INFO - Rendering animation preview with 3 frames
+2025-11-02 16:17:22,798 - src.utils - INFO - Rendering HTML animation with 3 frames
+2025-11-02 16:17:24,903 - src.utils - WARNING - Using rule-based translation: HOW YOU FEEL TODAY? LOTS WATER.
+2025-11-02 16:17:24,903 - src.utils - INFO - translate latency: 0.000s
+2025-11-02 16:17:24,904 - src.utils - WARNING - Unknown sign: TODAY?, using fallback
+2025-11-02 16:17:24,904 - src.utils - WARNING - Unknown sign: WATER., using fallback
+2025-11-02 16:17:24,909 - src.utils - INFO - Rendering animation preview with 10 frames
+2025-11-02 16:17:24,909 - src.utils - INFO - Rendering HTML animation with 10 frames
+2025-11-02 16:20:43,361 - src.utils - INFO - Recording audio for 5.0s...
+2025-11-02 16:20:48,907 - src.utils - INFO - Recording complete. Audio shape: (80000, 1), dtype: float32
+2025-11-02 16:20:48,910 - src.utils - INFO - Audio stats: min=-0.2670, max=0.1917, mean=0.0000
+2025-11-02 16:20:48,911 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 16:20:48,912 - src.utils - INFO - Transcribing from audio array...
+2025-11-02 16:20:48,912 - src.utils - INFO - Transcribing audio array: shape=(80000,), sample_rate=16000
+2025-11-02 16:20:49,712 - src.utils - INFO - Raw text result: 'How are you feeling today? Have lots of water.'
+2025-11-02 16:20:49,712 - src.utils - INFO - Number of segments: 1
+2025-11-02 16:20:49,712 - src.utils - INFO - Transcription: How are you feeling today? Have lots of water....
+2025-11-02 16:20:49,712 - src.utils - INFO - Confidence: 0.94
+2025-11-02 16:20:49,713 - src.utils - INFO - transcribe_audio_array latency: 0.801s
+2025-11-02 16:20:49,713 - src.utils - INFO - transcribe_microphone latency: 6.352s
+2025-11-02 16:20:51,589 - src.utils - WARNING - Using rule-based translation: HOW YOU FEEL TODAY? LOTS WATER.
+2025-11-02 16:20:51,590 - src.utils - INFO - translate latency: 0.001s
+2025-11-02 16:20:51,594 - src.utils - INFO - Rendering animation preview with 10 frames
+2025-11-02 16:20:51,594 - src.utils - INFO - Rendering HTML animation with 10 frames
+2025-11-02 16:23:22,421 - src.utils - INFO - Recording audio for 3.0s...
+2025-11-02 16:23:25,933 - src.utils - INFO - Recording complete. Audio shape: (48000, 1), dtype: float32
+2025-11-02 16:23:25,933 - src.utils - INFO - Audio stats: min=-0.0075, max=0.0053, mean=0.0000
+2025-11-02 16:23:25,935 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 16:23:25,935 - src.utils - INFO - Transcribing from audio array...
+2025-11-02 16:23:25,935 - src.utils - INFO - Transcribing audio array: shape=(48000,), sample_rate=16000
+2025-11-02 16:23:26,449 - src.utils - INFO - Raw text result: ''
+2025-11-02 16:23:26,450 - src.utils - INFO - Number of segments: 0
+2025-11-02 16:23:26,450 - src.utils - INFO - Transcription: ...
+2025-11-02 16:23:26,450 - src.utils - INFO - Confidence: 0.50
+2025-11-02 16:23:26,450 - src.utils - INFO - transcribe_audio_array latency: 0.515s
+2025-11-02 16:23:26,451 - src.utils - INFO - transcribe_microphone latency: 4.030s
+2025-11-02 16:23:29,501 - src.utils - INFO - Recording audio for 5.0s...
+2025-11-02 16:23:34,730 - src.utils - INFO - Recording complete. Audio shape: (80000, 1), dtype: float32
+2025-11-02 16:23:34,730 - src.utils - INFO - Audio stats: min=-0.2120, max=0.1525, mean=0.0000
+2025-11-02 16:23:34,731 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 16:23:34,731 - src.utils - INFO - Transcribing from audio array...
+2025-11-02 16:23:34,732 - src.utils - INFO - Transcribing audio array: shape=(80000,), sample_rate=16000
+2025-11-02 16:23:35,227 - src.utils - INFO - Raw text result: 'Bring lots of water, how are you feeling?'
+2025-11-02 16:23:35,227 - src.utils - INFO - Number of segments: 1
+2025-11-02 16:23:35,228 - src.utils - INFO - Transcription: Bring lots of water, how are you feeling?...
+2025-11-02 16:23:35,228 - src.utils - INFO - Confidence: 0.95
+2025-11-02 16:23:35,228 - src.utils - INFO - transcribe_audio_array latency: 0.495s
+2025-11-02 16:23:35,228 - src.utils - INFO - transcribe_microphone latency: 5.726s
+2025-11-02 16:23:37,711 - src.utils - WARNING - Using rule-based translation: BRING LOTS WATER HOW YOU FEELING?
+2025-11-02 16:23:37,711 - src.utils - INFO - translate latency: 0.000s
+2025-11-02 16:23:37,711 - src.utils - WARNING - Unknown sign: BRING, using fallback
+2025-11-02 16:23:37,711 - src.utils - WARNING - Unknown sign: FEELING?, using fallback
+2025-11-02 16:23:37,717 - src.utils - INFO - Rendering animation preview with 10 frames
+2025-11-02 16:23:37,717 - src.utils - INFO - Rendering HTML animation with 10 frames
+2025-11-02 16:24:32,414 - src.utils - INFO - GPU available: NVIDIA GeForce GTX 1650
+2025-11-02 16:24:44,537 - src.utils - INFO - Loading Whisper model: base
+2025-11-02 16:24:45,841 - src.utils - INFO - Whisper model loaded successfully on cuda
+2025-11-02 16:24:45,841 - src.utils - INFO - Initializing translator for ASL
+2025-11-02 16:24:45,843 - src.utils - INFO - Loaded gloss dictionary with 45 entries
+2025-11-02 16:24:45,843 - src.utils - INFO - Loading model: Helsinki-NLP/opus-mt-en-es
+2025-11-02 16:24:47,752 - src.utils - ERROR - Error loading model: Due to a serious vulnerability issue in `torch.load`, even with `weights_only=True`, we now require users to upgrade torch to at least v2.6 in order to use the function. This version restriction does not apply when loading files with safetensors.
+See the vulnerability report here https://nvd.nist.gov/vuln/detail/CVE-2025-32434
+2025-11-02 16:24:47,771 - src.utils - INFO - Initialized SignAvatarRenderer with default avatar
+2025-11-02 16:24:47,772 - src.utils - INFO - Loaded 49 gestures
+2025-11-02 16:24:47,772 - src.utils - INFO - All components initialized successfully
+2025-11-02 16:26:39,506 - src.utils - INFO - Recording audio for 6.0s...
+2025-11-02 16:26:46,042 - src.utils - INFO - Recording complete. Audio shape: (96000, 1), dtype: float32
+2025-11-02 16:26:46,042 - src.utils - INFO - Audio stats: min=-0.3163, max=0.2318, mean=0.0000
+2025-11-02 16:26:46,043 - src.utils - WARNING - noisereduce not available, skipping noise reduction
+2025-11-02 16:26:46,043 - src.utils - INFO - Transcribing from audio array...
+2025-11-02 16:26:46,043 - src.utils - INFO - Transcribing audio array: shape=(96000,), sample_rate=16000
+2025-11-02 16:26:47,317 - src.utils - INFO - Raw text result: 'How are you feeling today? Have lots of water.'
+2025-11-02 16:26:47,317 - src.utils - INFO - Number of segments: 1
+2025-11-02 16:26:47,317 - src.utils - INFO - Transcription: How are you feeling today? Have lots of water....
+2025-11-02 16:26:47,317 - src.utils - INFO - Confidence: 0.96
+2025-11-02 16:26:47,318 - src.utils - INFO - transcribe_audio_array latency: 1.275s
+2025-11-02 16:26:47,318 - src.utils - INFO - transcribe_microphone latency: 7.811s
+2025-11-02 16:26:50,165 - src.utils - WARNING - Using rule-based translation: HOW YOU FEEL TODAY? LOTS WATER.
+2025-11-02 16:26:50,165 - src.utils - INFO - translate latency: 0.000s
+2025-11-02 16:26:50,166 - src.utils - WARNING - Unknown sign: TODAY?, using fallback
+2025-11-02 16:26:50,166 - src.utils - WARNING - Unknown sign: WATER., using fallback
+2025-11-02 16:26:50,170 - src.utils - INFO - Rendering animation preview with 10 frames
+2025-11-02 16:26:50,171 - src.utils - INFO - Rendering HTML animation with 10 frames
